@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="90" viewBox="0 0 1320 90" role="img" aria-label="">
-<title></title>
-<defs><linearGradient id="wave"><stop stop-color="#665fee"/><stop offset=".46" stop-color="#2187f6"/><stop offset="1" stop-color="#19d6c3"/></linearGradient></defs><path d="M0 17Q200 77 419 24T813 33T1320 10V90H0Z" stroke="none" stroke-width="0" fill="url(#wave)" opacity="0.24" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 29Q234 0 431 32T861 42T1320 28V90H0Z" stroke="none" stroke-width="0" fill="url(#wave)" opacity="0.52" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 60C198 13 387 80 691 45S1145 25 1320 61V90H0Z" stroke="none" stroke-width="0" fill="url(#wave)" opacity="0.83" stroke-linecap="round" stroke-linejoin="round" />
-</svg>
