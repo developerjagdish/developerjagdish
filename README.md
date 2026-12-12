@@ -59,6 +59,14 @@
   <sub>Git · GitHub · VS Code · Nginx</sub>
 </p>
 
+<h2>Selected projects</h2>
+
+<ul>
+  <li><a href="https://github.com/developerjagdish/nexurl"><strong>NEXURL</strong></a> · Create a short link, choose a custom alias and track clicks with PHP and MySQL.</li>
+  <li><a href="https://github.com/developerjagdish/synth"><strong>SYNTH</strong></a> · A Next.js landing page with animated charts, staggered text and a full-screen menu.</li>
+  <li><a href="https://github.com/developerjagdish/LoudRoom"><strong>LoudRoom</strong></a> · A five-page podcast site built with HTML, CSS and vanilla JavaScript.</li>
+</ul>
+
 <h2>⚡ What I Build</h2>
 
 <table>
