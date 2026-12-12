@@ -1,106 +1,106 @@
-`>_` Jagdish Prasad
-```js
-console.log(`
-█████  ████▖  Agentic AI Engineer
-   ██  ██ ██  Full-Stack Developer
-   ██  ████▘
-█  ██  ██     Built for the AI era
-▝███▘  ██     Always learning
-`);
-```
-Portfolio · LinkedIn · X · Email
-I build AI agents, developer tools, and full-stack products. I decide which tools an agent can call, what evidence it should return, and when to hand a decision back to a person.
-> **What would I do differently if I built this today?**
->
-> That question keeps me learning. I try new models and techniques on familiar problems, compare the results, and rethink the habits that slow me down.
-`agents.js` · How I build
-One agent writes a patch. Another writes tests from the same brief without seeing the patch. If the checks pass, I review the code before merging.
-```js
-async function propose(brief, tools) {
-  const [patch, tests] =
-    await Promise.all([
-      tools.build(brief),
-      tools.writeTests(brief),
-    ]);
+<h1 align="center">Hi, I’m Jagdish Prasad 👋</h1>
 
-  const report = await tools.check(
-    patch,
-    tests,
-  );
+<h3 align="center">Agentic AI Engineer &nbsp;·&nbsp; Full-Stack Developer</h3>
 
-  return {
-    next: report.ok ? "review" : "revise",
-    patch, tests, report,
-  };
-}
-```
-<details>
-<summary><strong>Try it</strong> · Run a local example with Node.js</summary>
-Paste this below `propose` in `agents.js` and run `node agents.js`. This example uses a sample patch and tests in place of live model calls. It runs locally without API keys.
-```js
-const { isDeepStrictEqual: equal } =
-  require("node:util");
+<p align="center">
+  <a href="https://linkedin.com/in/devjagdish"><img height="29" src="./assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:jagdishprasad5143@gmail.com"><img height="29" src="./assets/email.svg" alt="Email"></a>
+</p>
 
-const tools = {
-  build: () => ids => [...new Set(ids)],
-  writeTests: () => [
-    [[3, 1, 3], [3, 1]],
-    [[0, 0, 2], [0, 2]],
-    [[], []],
-  ],
-  check: (run, cases) => ({
-    ok: cases.length > 0 && cases.every(
-      ([input, want]) =>
-        equal(run(input), want)
-    ),
-  }),
-};
+<h2>🚀 About Me</h2>
 
-const brief = "Deduplicate IDs in order";
-propose(brief, tools).then(({ next }) => {
-  console.log(next);
-});
-```
-The example prints `review`. Replace `[...new Set(ids)]` with `ids` to keep the duplicates and see `revise`.
-</details>
-`use-cases/` · What I build
-<details>
-<summary><code>debug</code> &nbsp; Why did one click send two invites?</summary>
-A coding agent traces the request from the button to the email service. A second agent simulates retries and double-clicks. I check that the fix still lets someone deliberately resend an invite.
-</details>
-<details>
-<summary><code>research</code> &nbsp; Which API fits our product?</summary>
-A research agent checks provider documentation against the budget, expected traffic, and required features. It cites the limits behind its recommendation and flags claims worth testing in a prototype.
-</details>
-<details>
-<summary><code>data</code> &nbsp; Where are signups dropping off?</summary>
-An agent runs read-only queries to compare each signup step by device and app version. It checks for missing tracking events and returns the queries so I can reproduce its findings.
-</details>
-<details>
-<summary><code>support</code> &nbsp; Can I move my delivery to Friday?</summary>
-If several orders match, the agent asks the customer to pick one. It finds an available slot, shows any fee, and waits for confirmation before changing the booking.
-</details>
-<details>
-<summary><code>AI automation</code> &nbsp; Can feedback become issue drafts?</summary>
-An n8n workflow collects feedback from forms and email. AI groups related requests and drafts a ticket with links to the source messages. A reviewer can approve the draft or attach it to an existing issue.
-</details>
-`stack.yml` · Tech stack
-```yaml
-ai:
-  vibe_coding: [Google Antigravity, Codex]
-  assistants: [Claude, ChatGPT]
-  automation: [n8n, webhooks, REST APIs]
+<img align="right" width="34%" src="./assets/agent-tools.svg" alt="Built for the AI era · An agent connected to search, code, data and tests">
 
-full_stack:
-  mern: [MongoDB, Express.js, React, Node.js]
-  languages: [JavaScript, Python, PHP]
-  ui: [Next.js, Tailwind CSS]
-  data: [PostgreSQL, Supabase]
-  tools: [Git, GitHub, Nginx]
-```
-`now.md` · Current focus
-Tool access — Exploring the Model Context Protocol (MCP) and separating read access from permission to change data.
-Agent evaluation — Comparing how models handle missing context, conflicting sources, and failed tool calls.
-Reusable skills — Turning lessons from each experiment into instructions and test cases for the next project.
----
-Open to freelance work and collaborations. Tell me what you’re building →
+<p>I’m based in <strong>Surat, India</strong>. I build <strong>AI agents</strong> that read code, search documents, and call APIs. I also build the <strong>full-stack apps</strong> people use to guide those agents.</p>
+
+<p>When a new model comes out, I revisit a familiar problem and ask <em>“How would I build this today?”</em> I compare the results, look for mistakes I missed, and rethink my approach.</p>
+
+<ul>
+  <li>🧩 I turn product ideas into working prototypes.</li>
+  <li>🔧 I connect tools and automate repetitive tasks with <strong>n8n</strong>.</li>
+  <li>💼 I’m open to freelance projects and collaborations.</li>
+</ul>
+
+<br clear="both">
+
+<h2>🛠️ Tech Stack</h2>
+
+<h3 align="center">AI Agents &amp; Vibe Coding</h3>
+
+<p align="center">
+  <img height="32" src="./assets/ag.svg" alt="Antigravity">
+  <img height="32" src="./assets/claude.svg" alt="Claude">
+  <img height="32" src="./assets/ai.svg" alt="ChatGPT">
+  <img height="32" src="./assets/codex.svg" alt="Codex">
+  <img height="32" src="./assets/n8n.svg" alt="n8n">
+</p>
+
+<h3 align="center">MERN &amp; UI Frameworks</h3>
+
+<p align="center">
+  <img width="300" src="./assets/mern.svg" alt="MongoDB · Express.js · React · Node.js · Next.js · Tailwind CSS">
+  <br>
+  <sub>MongoDB · Express.js · React · Node.js · Next.js · Tailwind CSS</sub>
+</p>
+
+<h3 align="center">Languages &amp; Data</h3>
+
+<p align="center">
+  <img width="248" src="./assets/lang.svg" alt="JavaScript · Python · PHP · PostgreSQL · Supabase">
+  <br>
+  <sub>JavaScript · Python · PHP · PostgreSQL · Supabase</sub>
+</p>
+
+<h3 align="center">Developer Tools</h3>
+
+<p align="center">
+  <img width="196" src="./assets/tools.svg" alt="Git · GitHub · VS Code · Nginx">
+  <br>
+  <sub>Git · GitHub · VS Code · Nginx</sub>
+</p>
+
+<h2>⚡ What I Build</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>🤖 AI agents</strong><br><br>Agents that search documents, cite their sources, and flag conflicting answers.</td>
+    <td width="50%" valign="top"><strong>🧱 Full-stack apps</strong><br><br>React dashboards that let teams inspect results, correct mistakes, and approve an agent’s next step.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>🔍 Developer tools</strong><br><br>Tools that turn bug reports into test cases and check whether a fix prevents the bug from returning.</td>
+    <td width="50%" valign="top"><strong>⚙️ AI automation</strong><br><br>Workflows that group customer feedback, link the original messages, and draft issues for review.</td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>🧪 How I use two agents to check a fix</strong></summary>
+
+  <p>Imagine a customer receives two invitations after a single click. I give one agent the request logs and code. A second agent gets the expected behavior and writes tests without seeing the proposed fix.</p>
+
+  <ul>
+    <li>A retry after a timeout should send one invitation.</li>
+    <li>A double-click should still send one invitation.</li>
+    <li>A deliberate resend should send a new invitation.</li>
+  </ul>
+
+  <p>I inspect the patch and the test results before deciding whether to merge.</p>
+</details>
+
+<h2>🎯 Current Focus</h2>
+
+<ul>
+  <li><strong>Agent tools</strong> — Connecting agents to APIs through the Model Context Protocol (MCP).</li>
+  <li><strong>Model evaluation</strong> — Testing how models handle missing details and failed tool calls.</li>
+  <li><strong>Reusable skills</strong> — Saving examples and tests so agents can follow the conventions of each codebase.</li>
+</ul>
+
+<h2>🤝 Let’s Connect</h2>
+
+<p align="center"><strong>Have a product idea or a workflow you’d like to improve?</strong></p>
+
+<p align="center">
+  <a href="mailto:jagdishprasad5143@gmail.com"><strong>jagdishprasad5143@gmail.com</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/developerjagdish">@developerjagdish</a>
+</p>
+
+<img width="100%" src="./assets/wave.svg" alt="">
